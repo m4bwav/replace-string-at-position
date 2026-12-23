@@ -96,7 +96,7 @@ CommonJS: `module.exports = replaceStringAtPosition`, with `replaceStringAtPosit
 ## Phases
 
 ### Phase 0: survey and baseline (2026-09-25, no package code changed)
-- [x] Cloned to `D:\m4bwa\Claude\Projects\Ai\replace-string-at-position`; survey output in the survey note
+- [x] Cloned; survey output in the survey note
 - [x] Old build and tests run as they are: cannot run (snyk 401, xo 0.15 crash, ava 8 directory import); logged
 - [x] Golden capture from the published 1.0.4 committed under `test/golden/` with its script and `codec.cjs`
 - [x] everlast registered (mode repo, sync push); AGENTS.md, CLAUDE.md (import line first), Copilot pointer

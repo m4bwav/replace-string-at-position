@@ -18,7 +18,7 @@ Pages: Home, Getting-Started, API-Reference, How-Text-Is-Replaced (the behaviour
 
 ## Where the pages are
 
-`D:\m4bwa\Claude\Projects\Ai\replace-string-at-position.wiki` (a sibling of this clone, outside this repository), branch `master`, remote `origin` = `https://github.com/m4bwav/replace-string-at-position.wiki.git`. Files: the eleven above as `.md`. Plain markdown links between pages (`[Recipes](Recipes)`), no wikilinks, LF line endings.
+`..\replace-string-at-position.wiki` (a sibling of this clone, outside this repository), branch `master`, remote `origin` = `https://github.com/m4bwav/replace-string-at-position.wiki.git`. Files: the eleven above as `.md`. Plain markdown links between pages (`[Recipes](Recipes)`), no wikilinks, LF line endings.
 
 ## How it was published
 
